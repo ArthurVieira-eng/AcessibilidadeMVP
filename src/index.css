@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-500: #3b82f6;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  
+  --color-emerald-600: #059669;
+  --color-emerald-700: #047857;
+  
+  --color-orange-500: #f97316;
+  --color-orange-600: #ea580c;
+  
+  --color-gray-50: #f9fafb;
+  --color-gray-200: #e5e7eb;
+  --color-gray-400: #9ca3af;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+}
+
+body {
+  @apply bg-gray-50 text-gray-700;
+}
